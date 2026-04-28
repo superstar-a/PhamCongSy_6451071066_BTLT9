@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "553136327571",
+    "project_id": "bttl-5ccd7",
+    "storage_bucket": "bttl-5ccd7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:553136327571:android:25c83ebf369d6183dcf666",
+        "android_client_info": {
+          "package_name": "com.example.bttl"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDg7bu8AtFGZVEhOnnMbwg9JpNfQpw2zTg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
